@@ -1,0 +1,47 @@
+[
+  {
+    "user_id": "967179",
+    "recording_id": "825780",
+    "language": "hi",
+    "duration": 5.2,
+    "rec_url_gcp": "https://storage.googleapis.com/upload_goai/967179/825780_recording.wav",
+    "transcription_url": "https://storage.googleapis.com/upload_goai/967179/825780_transcription.json",
+    "metadata_url": "https://storage.googleapis.com/upload_goai/967179/825780_metadata.json"
+  },
+  {
+    "user_id": "967180",
+    "recording_id": "825781",
+    "language": "hi",
+    "duration": 8.7,
+    "rec_url_gcp": "https://storage.googleapis.com/upload_goai/967180/825781_recording.wav",
+    "transcription_url": "https://storage.googleapis.com/upload_goai/967180/825781_transcription.json",
+    "metadata_url": "https://storage.googleapis.com/upload_goai/967180/825781_metadata.json"
+  },
+  {
+    "user_id": "967181",
+    "recording_id": "825782",
+    "language": "hi",
+    "duration": 12.3,
+    "rec_url_gcp": "https://storage.googleapis.com/upload_goai/967181/825782_recording.wav",
+    "transcription_url": "https://storage.googleapis.com/upload_goai/967181/825782_transcription.json",
+    "metadata_url": "https://storage.googleapis.com/upload_goai/967181/825782_metadata.json"
+  },
+  {
+    "user_id": "967182",
+    "recording_id": "825783",
+    "language": "hi",
+    "duration": 4.1,
+    "rec_url_gcp": "https://storage.googleapis.com/upload_goai/967182/825783_recording.wav",
+    "transcription_url": "https://storage.googleapis.com/upload_goai/967182/825783_transcription.json",
+    "metadata_url": "https://storage.googleapis.com/upload_goai/967182/825783_metadata.json"
+  },
+  {
+    "user_id": "967183",
+    "recording_id": "825784",
+    "language": "hi",
+    "duration": 15.6,
+    "rec_url_gcp": "https://storage.googleapis.com/upload_goai/967183/825784_recording.wav",
+    "transcription_url": "https://storage.googleapis.com/upload_goai/967183/825784_transcription.json",
+    "metadata_url": "https://storage.googleapis.com/upload_goai/967183/825784_metadata.json"
+  }
+]

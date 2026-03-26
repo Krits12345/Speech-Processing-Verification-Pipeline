@@ -1,0 +1,9 @@
+transformers
+datasets
+jiwer
+torch
+librosa
+requests
+pandas
+evaluate
+soundfile
